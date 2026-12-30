@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14243a"><meta name="description" content="English Every Day: 15 minuti al giorno per migliorare il tuo inglese.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<title>English Every Day</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#" aria-label="English Every Day"><span class="brand-mark">E</span><span>English <b>Every Day</b></span></a><span class="streak" id="streak">0 giorni di studio</span></header>
+<main class="shell">
+<section class="hero"><div><p class="eyebrow">IL TUO PERCORSO · LIVELLO B1</p><h1>Un po' di inglese.<br><em>Ogni giorno.</em></h1><p class="hero-copy">15 minuti al giorno per migliorare vocabolario, comprensione e sicurezza nel parlare.</p></div><div class="hero-stat"><strong>15′</strong><span>al giorno</span></div></section>
+<section class="overview" aria-label="Riepilogo progressi"><article><span class="metric" id="daysDone">0/7</span><span class="metric-label">giorni completati</span></article><article><span class="metric" id="wordsSeen">0</span><span class="metric-label">parole ripassate</span></article><article><span class="metric" id="bestScore">—</span><span class="metric-label">miglior test</span></article></section>
+<nav class="tabs" aria-label="Sezioni"><button class="tab active" data-tab="lesson">Lezione</button><button class="tab" data-tab="quiz">Test giornaliero</button><button class="tab" data-tab="weekly">Test settimanale</button><button class="tab" data-tab="progress">Progressi</button></nav>
+<section id="lessonView" class="view">
+<div class="section-head"><div><p class="eyebrow">IL PROGRAMMA</p><h2>Le tue 7 giornate</h2></div><span class="muted">105 parole · 105 frasi</span></div>
+<div id="dayList" class="day-list"></div>
+<div id="lessonContent" class="lesson-content"><div class="empty-state"><span class="empty-icon">✦</span><h3>Scegli da dove iniziare</h3><p>Apri una giornata per studiare vocaboli e frasi con traduzione e pronuncia.</p></div></div>
+</section>
+<section id="quizView" class="view hidden"><div class="section-head"><div><p class="eyebrow">VERIFICA QUOTIDIANA</p><h2>Test giornaliero</h2></div><span class="muted">10 domande</span></div><div id="dailyQuiz" class="quiz-panel"><p>Seleziona una giornata e mettiti alla prova.</p><button class="primary" id="startDaily">Inizia il test</button></div></section>
+<section id="weeklyView" class="view hidden"><div class="section-head"><div><p class="eyebrow">VERIFICA SETTIMANALE</p><h2>Quanto hai imparato?</h2></div><span class="muted">20 domande</span></div><div id="weeklyQuiz" class="quiz-panel"><p>Il test include parole e frasi di tutte le 7 giornate.</p><button class="primary" id="startWeekly">Inizia il test settimanale</button></div></section>
+<section id="progressView" class="view hidden"><div class="section-head"><div><p class="eyebrow">IL TUO ANDAMENTO</p><h2>Progressi e ripasso</h2></div></div><div id="progressContent" class="progress-panel"></div></section>
+</main>
+<footer><span>ENGLISH EVERY DAY</span><span>Il progresso nasce dalla costanza.</span></footer>
+<script src="lessons.js"></script><script src="app.js"></script>
+</body></html>

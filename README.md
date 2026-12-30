@@ -1,10 +1,10 @@
 # English Every Day
 
-Progressive Web App (PWA) per un percorso di inglese B1 di 7 giorni.
+Progressive Web App (PWA) per un percorso di inglese B1 di 30 giorni.
 
 ## Contenuti
-- 7 lezioni tematiche.
-- 15 vocaboli e 15 frasi per giornata (105 vocaboli + 105 frasi).
+- 30 lezioni tematiche.
+- 15 vocaboli e 15 frasi per giornata (450 vocaboli + 450 frasi).
 - Traduzione italiana e pronuncia tramite sintesi vocale del dispositivo.
 - Test giornaliero da 10 domande e test settimanale da 20 domande.
 - Storico dei risultati e avanzamento salvati localmente nel browser.

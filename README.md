@@ -3,7 +3,7 @@
 Progressive Web App per un percorso di inglese strutturato sui sei livelli CEFR/QCER (A1–C2), con interfaccia italiana e uso da browser o iPhone.
 
 ## Struttura didattica
-- Sei livelli selezionabili; B1 contiene il percorso originario di 30 unità.
+- Sei livelli selezionabili; il percorso B1 attualmente disponibile contiene 7 unità.
 - A1, A2, B2, C1 e C2 sono organizzati in 90 unità ciascuno.
 - Ogni unità presenta lessico, frasi modello e un focus grammaticale.
 - Sintesi vocale inglese, ripetizione con microfono e modalità di ascolto guidato con rivelazione della frase dopo l’ascolto (funzioni dipendenti dal browser).

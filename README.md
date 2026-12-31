@@ -1,27 +1,24 @@
 # English Every Day
 
-Progressive Web App (PWA) con selezione dei sei livelli CEFR/QCER da A1 a C2. Il percorso didattico attualmente disponibile è B1, articolato in 30 giorni.
+Progressive Web App per un percorso di inglese strutturato sui sei livelli CEFR/QCER (A1–C2), con interfaccia italiana e uso da browser o iPhone.
 
-## Contenuti
-- Selettore dei livelli CEFR/QCER A1, A2, B1, B2, C1 e C2; percorso B1 disponibile con 30 lezioni tematiche.
-- Gli altri cinque percorsi sono indicati come in preparazione e non vengono presentati come corsi già disponibili.
-- 15 vocaboli e 15 frasi per giornata (450 vocaboli + 450 frasi).
-- Traduzione italiana e pronuncia tramite sintesi vocale del dispositivo.
-- Test giornaliero da 10 domande e test settimanale da 20 domande.
-- Storico dei risultati e avanzamento salvati localmente nel browser.
-- Service worker per la disponibilità offline dopo il primo caricamento.
+## Struttura didattica
+- Sei livelli selezionabili; B1 contiene il percorso originario di 30 unità.
+- A1, A2, B2, C1 e C2 sono organizzati in 90 unità ciascuno.
+- Ogni unità presenta lessico, frasi modello e un focus grammaticale.
+- Sintesi vocale inglese e, dove il browser lo supporta, riconoscimento vocale per esercitarsi nella ripetizione.
+- Test giornalieri, settimanali e finale; storico e progressi distinti per livello.
+- I dati di avanzamento restano nel browser e non vengono sincronizzati tra dispositivi.
+
+## Nota sulla qualità dei contenuti
+La struttura dei cinque percorsi da 90 unità è presente, ma la generazione attuale riutilizza parte del lessico e applica modelli di frase ai temi. Non equivale ancora a un corso interamente revisionato da un redattore madrelingua. Le unità devono essere sottoposte a revisione linguistica, controllo delle traduzioni, progressione grammaticale e validazione degli esercizi prima di poter essere definite editorialmente complete.
 
 ## Pubblicazione con GitHub Pages
-1. Aprire **Settings → Pages** nel repository.
-2. In **Build and deployment**, selezionare **Deploy from a branch**.
-3. Scegliere il branch **main** e la cartella **/(root)**, quindi salvare.
-4. Attendere la pubblicazione. L'indirizzo sarà `https://gz74f7fgrz-lab.github.io/english-every-day/`.
+Repository: https://github.com/gz74f7fgrz-lab/english-every-day  
+App: https://gz74f7fgrz-lab.github.io/english-every-day/
 
 ## Installazione su iPhone
 Aprire il link in Safari, premere **Condividi → Aggiungi alla schermata Home**.
 
-## Dati e privacy
-I progressi sono memorizzati in localStorage sul dispositivo e nel browser usato. Non è previsto un account né la sincronizzazione tra dispositivi.
-
-## Nota tecnica
-La pronuncia usa la sintesi vocale integrata nel browser. La disponibilità delle voci inglesi dipende da iOS/browser e dalle voci installate.
+## Privacy e compatibilità
+I progressi sono memorizzati in localStorage. La sintesi vocale e il riconoscimento dipendono dalle funzionalità disponibili nel browser e dalle autorizzazioni concesse.

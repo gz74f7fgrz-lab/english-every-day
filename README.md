@@ -6,12 +6,14 @@ Progressive Web App per un percorso di inglese strutturato sui sei livelli CEFR/
 - Sei livelli selezionabili; B1 contiene il percorso originario di 30 unità.
 - A1, A2, B2, C1 e C2 sono organizzati in 90 unità ciascuno.
 - Ogni unità presenta lessico, frasi modello e un focus grammaticale.
-- Sintesi vocale inglese e, dove il browser lo supporta, riconoscimento vocale per esercitarsi nella ripetizione.
+- Sintesi vocale inglese, ripetizione con microfono e modalità di ascolto guidato con rivelazione della frase dopo l’ascolto (funzioni dipendenti dal browser).
 - Test giornalieri, settimanali e finale; storico e progressi distinti per livello.
 - I dati di avanzamento restano nel browser e non vengono sincronizzati tra dispositivi.
 
-## Nota sulla qualità dei contenuti
-La struttura dei cinque percorsi da 90 unità è presente, ma la generazione attuale riutilizza parte del lessico e applica modelli di frase ai temi. Non equivale ancora a un corso interamente revisionato da un redattore madrelingua. Le unità devono essere sottoposte a revisione linguistica, controllo delle traduzioni, progressione grammaticale e validazione degli esercizi prima di poter essere definite editorialmente complete.
+## Stato editoriale: lavoro in corso
+Le lezioni dei livelli A1, A2, B2, C1 e C2 mostrano ora obiettivo comunicativo, focus grammaticale, nota esplicativa e attività di produzione, oltre a una modalità di ascolto guidato. La struttura contiene 90 unità per ciascuno di questi livelli.
+
+Questa implementazione non va ancora considerata una certificazione di qualità editoriale: il lessico di supporto è ancora riutilizzato tra più giornate e le frasi dei cinque percorsi sono in parte costruite da modelli. Il percorso B1 storico contiene attualmente 7 unità. Restano da completare la riscrittura autoriale e la revisione linguistica delle unità, l’estensione coerente del B1, gli esercizi grammaticali e di comprensione con correzione, e una verifica completa su dispositivi e browser. Non presentiamo quindi il corso come finito finché questi controlli non sono superati.
 
 ## Pubblicazione con GitHub Pages
 Repository: https://github.com/gz74f7fgrz-lab/english-every-day  

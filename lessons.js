@@ -1,4 +1,4 @@
-/* Contenuti didattici: livello B1, 7 giorni, 15 vocaboli e 15 frasi per giorno. */
+/* Contenuti didattici: livello B1, 30 unità disponibili. Obiettivo editoriale: 90 unità. */
 window.LESSONS = [
 {title:"Presentarsi e parlare di sé",topic:"Presentations",words:`introduce|presentare
 background|esperienza, provenienza

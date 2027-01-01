@@ -1,28 +1,46 @@
 # English Every Day
 
-Progressive Web App per un percorso di inglese strutturato sui sei livelli CEFR/QCER (A1–C2), con interfaccia italiana e uso da browser o iPhone.
+Progressive Web App per lo studio dell'inglese con interfaccia italiana, sei livelli selezionabili (A1–C2) e fruizione da browser/iPhone.
 
-## Struttura didattica
-- Sei livelli selezionabili; il percorso B1 attualmente disponibile contiene 7 unità.
-- A1, A2, B2, C1 e C2 sono organizzati in 90 unità ciascuno.
-- Ogni unità presenta lessico, frasi modello e un focus grammaticale.
-- Sintesi vocale inglese, ripetizione con microfono e modalità di ascolto guidato con rivelazione della frase dopo l’ascolto (funzioni dipendenti dal browser).
-- Test giornalieri, settimanali e finale; storico e progressi distinti per livello.
-- I dati di avanzamento restano nel browser e non vengono sincronizzati tra dispositivi.
+## Stato reale dei contenuti — audit 1 gennaio 2027
 
-## Stato editoriale: lavoro in corso
+| Livello | Unità | Voci lessicali | Lemmi distinti | Frasi | Frasi distinte |
+|---|---:|---:|---:|---:|---:|
+| A1 | 90 | 1.350 | 105 | 1.350 | 1.350 |
+| A2 | 90 | 1.350 | 105 | 1.350 | 1.350 |
+| B1 | 30 | 450 | da verificare | 450 | da verificare |
+| B2 | 90 | 1.350 | 105 | 1.350 | 1.350 |
+| C1 | 90 | 1.350 | 105 | 1.350 | 1.350 |
+| C2 | 90 | 1.350 | 105 | 1.350 | 1.350 |
 
-**Verifica correttiva:** il file `lessons.js` contiene 7 unità B1, non 30. L'app ora converte i dati testuali di queste unità nel formato utilizzato dal motore delle lezioni e mostra un esercizio grammaticale con soluzione spiegata, una comprensione scritta con domanda specifica e un ascolto basato sullo stesso brano per ciascuna delle 7 unità. Questo non estende il percorso a 90 giorni.
-Le lezioni dei livelli A1, A2, B2, C1 e C2 mostrano ora obiettivo comunicativo, focus grammaticale, nota esplicativa e attività di produzione, oltre a una modalità di ascolto guidato. La struttura contiene 90 unità per ciascuno di questi livelli.
+**Questa versione non è ancora un corso completo di qualità editoriale.** I cinque percorsi A1/A2/B2/C1/C2 hanno 105 lemmi per livello ripetuti nel percorso; le 1.350 frasi per livello sono ottenute da una banca di 15 strutture ricorrenti adattate ai temi e non sono 1.350 esempi scritti e revisionati individualmente. Il B1 contiene 30 unità, non 90. Nei percorsi A1/A2/B2/C1/C2 non sono ancora presenti comprensioni scritte e ascolti con domande e feedback per ogni unità. Il motore di ascolto usa la sintesi vocale del browser: non equivale a registrazioni di parlanti madrelingua.
 
-Questa implementazione non va ancora considerata una certificazione di qualità editoriale: il repertorio lessicale dei cinque percorsi è ancora limitato e riutilizzato tra più giornate; le frasi sono in parte costruite da modelli. Il percorso B1 attualmente contiene 7 unità. Restano da completare l’estensione del B1 da 7 a 90 unità, la riscrittura autoriale e la revisione linguistica delle 90 unità degli altri livelli, l’ampliamento del lessico distinto, dialoghi originali e una verifica completa su dispositivi e browser. Non presentiamo quindi il corso come finito finché questi controlli non sono superati.
+## Funzioni applicative disponibili
+- Selezione del livello e avanzamento separato per percorso.
+- 15 vocaboli e 15 frasi per unità nei cinque percorsi da 90 unità; 15+15 nel B1 disponibile.
+- Focus grammaticali e note esplicative nei percorsi che li prevedono.
+- Sintesi vocale inglese e, dove supportato, riconoscimento vocale tramite browser.
+- Test giornalieri, settimanali e finale; storico locale dei risultati.
 
-## Pubblicazione con GitHub Pages
+## Criteri di completamento editoriale
+Un livello potrà essere dichiarato completo soltanto quando:
+1. B1 avrà 90 unità effettive.
+2. Ogni unità avrà lessico contestualizzato e non riciclato artificialmente.
+3. Dialoghi ed esempi saranno autonomi, naturali e revisionati; niente frasi ottenute sostituendo parole in modelli fissi.
+4. Ogni focus grammaticale includerà spiegazione, esercizi progressivi, soluzione e motivazione dell'errore.
+5. Ogni unità includerà una comprensione scritta e un ascolto distinti, con domande specifiche, risposte e feedback.
+6. La progressione sarà verificata rispetto ai descrittori QCER pertinenti. L'audit automatico controlla struttura e duplicazioni, non certifica la qualità linguistica né attribuisce una certificazione QCER.
+7. Saranno eseguiti controlli automatici e revisione umana finale su grammatica, lessico, traduzioni, livello, coerenza e accessibilità.
+
+## Audit tecnico
+Eseguire `quality-audit.js` nella console del browser dopo il caricamento dei file dell'app. Il rapporto evidenzia copertura e duplicazioni; un esito strutturale positivo non sostituisce la revisione editoriale.
+
+## Pubblicazione
 Repository: https://github.com/gz74f7fgrz-lab/english-every-day  
 App: https://gz74f7fgrz-lab.github.io/english-every-day/
 
-## Installazione su iPhone
+## iPhone
 Aprire il link in Safari, premere **Condividi → Aggiungi alla schermata Home**.
 
 ## Privacy e compatibilità
-I progressi sono memorizzati in localStorage. La sintesi vocale e il riconoscimento dipendono dalle funzionalità disponibili nel browser e dalle autorizzazioni concesse.
+I progressi sono memorizzati in `localStorage` sul dispositivo e browser in uso. Sintesi vocale e riconoscimento dipendono da browser, sistema operativo e autorizzazioni.

@@ -82,7 +82,6 @@ window.B1_EDITORIAL_DAYS = [
  ["I will send a written confirmation with the revised quantities.","Invierò una conferma scritta con le quantità aggiornate."],
  ["Please contact me directly if any further issue arises.","Contattatemi direttamente se dovesse emergere un altro problema."],
  ["We value the relationship and want to resolve this matter fairly.","Diamo valore al rapporto e vogliamo risolvere la questione in modo equo."],
- ["The final decision will depend on the inspection results.","La decisione finale dipenderà dai risultati dell'ispezione."],
  ["Once the missing components arrive, we can complete the installation.","Quando arriveranno i componenti mancanti, potremo completare l'installazione."],
  ["The customer accepted the revised plan on the condition that the deadline remained unchanged.","Il cliente ha accettato il piano aggiornato a condizione che la scadenza restasse invariata."],
  ["We should avoid making assumptions until the supplier replies.","Dovremmo evitare di fare supposizioni finché il fornitore non risponde."]

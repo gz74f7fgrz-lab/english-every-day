@@ -21,7 +21,16 @@
     };
   };
   const rows = Object.entries(window.LEVEL_COURSES || {}).map(([level, days]) => audit(level, days));
-  rows.push(audit("B1", window.LESSONS || []));
+  const b1 = (window.LESSONS || []).map(day => ({
+    ...day,
+    words: String(day.words || "").split("\\n").filter(Boolean).map(line => {
+      const [en, ...it] = line.split("|"); return { en, it: it.join("|") };
+    }),
+    phrases: String(day.phrases || "").split("\\n").filter(Boolean).map(line => {
+      const [en, ...it] = line.split("|"); return { en, it: it.join("|") };
+    })
+  }));
+  rows.push(audit("B1", b1));
   console.table(rows);
   return rows;
 })();

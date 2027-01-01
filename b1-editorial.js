@@ -115,4 +115,813 @@ window.B1_EDITORIAL_DAYS = [
  {title:"Summarising an agreement",text:"Before we finish, let me confirm the actions. You will dispatch the six missing items tomorrow by express courier. We will send the photographs and serial numbers this afternoon. The additional transport cost will be covered by your company, and the revised delivery note will refer to the original purchase order. Please reply to my email to confirm that these arrangements are correct.",question:"Who will pay the additional transport cost?",options:["The purchasing company.","The courier.","The supplier's company.","The manufacturer of the sensors."],answer:2,explanation:"The speaker states that the supplier's company will cover the extra transport cost."}
  ]
 }
+,{
+  "id": 32,
+  "title": "Organizzare un intervento presso il cliente",
+  "topic": "Planning an on-site service visit",
+  "objective": "Concordare accesso, orari, responsabilità e requisiti di sicurezza prima di un intervento tecnico.",
+  "grammar": "First conditional e modali di obbligo",
+  "grammarNote": "Il first conditional descrive una conseguenza realistica: If the site manager confirms access, we will start at eight. Dopo if si usa il present simple, non will. Must esprime un obbligo; have to indica spesso una regola esterna; should dà un consiglio.",
+  "exercise": {
+    "prompt": "Completa: If the customer ___ (provide) the access code, the technicians ___ (be able) to enter. Trasforma: It is necessary to wear safety shoes.",
+    "answer": "If the customer provides the access code, the technicians will be able to enter. / You must wear safety shoes.",
+    "explanation": "Nella proposizione con if si usa il present simple (provides); nella principale si usa will + forma base. Must esprime l'obbligo."
+  },
+  "words": [
+    {
+      "en": "site visit",
+      "it": "visita presso il sito"
+    },
+    {
+      "en": "site manager",
+      "it": "responsabile del sito"
+    },
+    {
+      "en": "access permit",
+      "it": "permesso di accesso"
+    },
+    {
+      "en": "entry pass",
+      "it": "tesserino d'ingresso"
+    },
+    {
+      "en": "security desk",
+      "it": "reception di sicurezza"
+    },
+    {
+      "en": "visitor",
+      "it": "visitatore"
+    },
+    {
+      "en": "induction",
+      "it": "briefing introduttivo"
+    },
+    {
+      "en": "safety briefing",
+      "it": "briefing sulla sicurezza"
+    },
+    {
+      "en": "risk assessment",
+      "it": "valutazione dei rischi"
+    },
+    {
+      "en": "method statement",
+      "it": "procedura operativa"
+    },
+    {
+      "en": "permit to work",
+      "it": "permesso di lavoro"
+    },
+    {
+      "en": "work area",
+      "it": "area di lavoro"
+    },
+    {
+      "en": "restricted area",
+      "it": "area riservata"
+    },
+    {
+      "en": "plant room",
+      "it": "locale impianti"
+    },
+    {
+      "en": "switchboard",
+      "it": "quadro elettrico"
+    },
+    {
+      "en": "control panel",
+      "it": "pannello di controllo"
+    },
+    {
+      "en": "isolation",
+      "it": "sezionamento"
+    },
+    {
+      "en": "lockout",
+      "it": "blocco di sicurezza"
+    },
+    {
+      "en": "tagout",
+      "it": "etichettatura di sicurezza"
+    },
+    {
+      "en": "protective equipment",
+      "it": "dispositivi di protezione"
+    },
+    {
+      "en": "safety shoes",
+      "it": "scarpe antinfortunistiche"
+    },
+    {
+      "en": "hard hat",
+      "it": "casco protettivo"
+    },
+    {
+      "en": "safety glasses",
+      "it": "occhiali protettivi"
+    },
+    {
+      "en": "high-visibility vest",
+      "it": "giubbotto alta visibilità"
+    },
+    {
+      "en": "ear protection",
+      "it": "protezione dell'udito"
+    },
+    {
+      "en": "gloves",
+      "it": "guanti"
+    },
+    {
+      "en": "harness",
+      "it": "imbracatura"
+    },
+    {
+      "en": "ladder",
+      "it": "scala"
+    },
+    {
+      "en": "platform",
+      "it": "piattaforma"
+    },
+    {
+      "en": "scaffold",
+      "it": "impalcatura"
+    },
+    {
+      "en": "access route",
+      "it": "percorso di accesso"
+    },
+    {
+      "en": "emergency exit",
+      "it": "uscita di emergenza"
+    },
+    {
+      "en": "assembly point",
+      "it": "punto di raccolta"
+    },
+    {
+      "en": "first-aid kit",
+      "it": "cassetta di pronto soccorso"
+    },
+    {
+      "en": "fire extinguisher",
+      "it": "estintore"
+    },
+    {
+      "en": "hazard",
+      "it": "pericolo"
+    },
+    {
+      "en": "risk",
+      "it": "rischio"
+    },
+    {
+      "en": "precaution",
+      "it": "precauzione"
+    },
+    {
+      "en": "incident",
+      "it": "incidente"
+    },
+    {
+      "en": "near miss",
+      "it": "mancato infortunio"
+    },
+    {
+      "en": "injury",
+      "it": "infortunio"
+    },
+    {
+      "en": "spill",
+      "it": "versamento"
+    },
+    {
+      "en": "warning sign",
+      "it": "cartello di avvertimento"
+    },
+    {
+      "en": "barrier",
+      "it": "barriera"
+    },
+    {
+      "en": "guard",
+      "it": "protezione"
+    },
+    {
+      "en": "supervision",
+      "it": "supervisione"
+    },
+    {
+      "en": "authorisation",
+      "it": "autorizzazione"
+    },
+    {
+      "en": "responsibility",
+      "it": "responsabilità"
+    },
+    {
+      "en": "procedure",
+      "it": "procedura"
+    },
+    {
+      "en": "checklist",
+      "it": "lista di controllo"
+    },
+    {
+      "en": "toolbox talk",
+      "it": "riunione sulla sicurezza"
+    },
+    {
+      "en": "equipment",
+      "it": "attrezzatura"
+    },
+    {
+      "en": "tool",
+      "it": "utensile"
+    },
+    {
+      "en": "spare part",
+      "it": "ricambio"
+    },
+    {
+      "en": "test instrument",
+      "it": "strumento di misura"
+    },
+    {
+      "en": "multimeter",
+      "it": "multimetro"
+    },
+    {
+      "en": "calibration",
+      "it": "taratura"
+    },
+    {
+      "en": "measurement",
+      "it": "misurazione"
+    },
+    {
+      "en": "reading",
+      "it": "valore rilevato"
+    },
+    {
+      "en": "test result",
+      "it": "risultato della prova"
+    },
+    {
+      "en": "shutdown",
+      "it": "arresto"
+    },
+    {
+      "en": "restart",
+      "it": "riavvio"
+    },
+    {
+      "en": "isolation point",
+      "it": "punto di sezionamento"
+    },
+    {
+      "en": "power supply",
+      "it": "alimentazione elettrica"
+    },
+    {
+      "en": "backup supply",
+      "it": "alimentazione di riserva"
+    },
+    {
+      "en": "voltage",
+      "it": "tensione"
+    },
+    {
+      "en": "current",
+      "it": "corrente"
+    },
+    {
+      "en": "earthing",
+      "it": "messa a terra"
+    },
+    {
+      "en": "cable route",
+      "it": "percorso dei cavi"
+    },
+    {
+      "en": "ceiling void",
+      "it": "intercapedine del controsoffitto"
+    },
+    {
+      "en": "access hatch",
+      "it": "botola d'ispezione"
+    },
+    {
+      "en": "ceiling",
+      "it": "soffitto"
+    },
+    {
+      "en": "floor",
+      "it": "pavimento"
+    },
+    {
+      "en": "working hours",
+      "it": "orario di lavoro"
+    },
+    {
+      "en": "appointment",
+      "it": "appuntamento"
+    },
+    {
+      "en": "rescheduling",
+      "it": "riprogrammazione"
+    }
+  ],
+  "phrases": [
+    {
+      "en": "We are planning a site visit for next Wednesday.",
+      "it": "Stiamo programmando una visita per mercoledì prossimo."
+    },
+    {
+      "en": "Could you confirm who will meet our technicians at the entrance?",
+      "it": "Potete confermare chi incontrerà i nostri tecnici all'ingresso?"
+    },
+    {
+      "en": "The site manager needs the visitors' names in advance.",
+      "it": "Il responsabile ha bisogno dei nomi in anticipo."
+    },
+    {
+      "en": "Please arrange an entry pass for each member of the team.",
+      "it": "Predisponete un tesserino per ogni membro della squadra."
+    },
+    {
+      "en": "All visitors must report to the security desk.",
+      "it": "Tutti i visitatori devono presentarsi alla reception."
+    },
+    {
+      "en": "The safety briefing will take about twenty minutes.",
+      "it": "Il briefing sulla sicurezza durerà circa venti minuti."
+    },
+    {
+      "en": "We cannot start work until the induction is complete.",
+      "it": "Non possiamo iniziare finché il briefing non è terminato."
+    },
+    {
+      "en": "The work area is restricted to authorised personnel.",
+      "it": "L'area è riservata al personale autorizzato."
+    },
+    {
+      "en": "We need a permit to work before opening the switchboard.",
+      "it": "Serve un permesso prima di aprire il quadro."
+    },
+    {
+      "en": "The risk assessment must be reviewed before the visit.",
+      "it": "La valutazione dei rischi va riesaminata prima della visita."
+    },
+    {
+      "en": "Our method statement describes each stage of the intervention.",
+      "it": "La procedura descrive ogni fase dell'intervento."
+    },
+    {
+      "en": "Technicians have to wear safety shoes and high-visibility vests.",
+      "it": "I tecnici devono indossare scarpe e giubbotti ad alta visibilità."
+    },
+    {
+      "en": "Hard hats are compulsory in the production area.",
+      "it": "I caschi sono obbligatori in produzione."
+    },
+    {
+      "en": "You should use ear protection near the compressor room.",
+      "it": "Dovresti proteggere l'udito vicino alla sala compressori."
+    },
+    {
+      "en": "Please keep the emergency exit clear at all times.",
+      "it": "Mantenete sempre libera l'uscita di emergenza."
+    },
+    {
+      "en": "The assembly point is outside the main gate.",
+      "it": "Il punto di raccolta è fuori dal cancello principale."
+    },
+    {
+      "en": "There is a first-aid kit next to the security office.",
+      "it": "La cassetta di pronto soccorso è accanto all'ufficio sicurezza."
+    },
+    {
+      "en": "The fire extinguisher must remain accessible.",
+      "it": "L'estintore deve restare accessibile."
+    },
+    {
+      "en": "We identified a potential hazard near the access route.",
+      "it": "Abbiamo individuato un pericolo vicino al percorso d'accesso."
+    },
+    {
+      "en": "A warning sign has been placed beside the wet floor.",
+      "it": "È stato collocato un cartello accanto al pavimento bagnato."
+    },
+    {
+      "en": "The barrier prevents visitors from entering the test area.",
+      "it": "La barriera impedisce ai visitatori di entrare nell'area prove."
+    },
+    {
+      "en": "The site manager will supervise the isolation procedure.",
+      "it": "Il responsabile supervisionerà il sezionamento."
+    },
+    {
+      "en": "The power supply must be isolated before maintenance begins.",
+      "it": "L'alimentazione va sezionata prima della manutenzione."
+    },
+    {
+      "en": "We will apply lockout and tagout before touching the equipment.",
+      "it": "Applicheremo blocco ed etichettatura prima di intervenire."
+    },
+    {
+      "en": "Nobody should remove the safety tag without authorisation.",
+      "it": "Nessuno dovrebbe rimuovere l'etichetta senza autorizzazione."
+    },
+    {
+      "en": "Could you show us the isolation point on the drawing?",
+      "it": "Potete indicarci il punto di sezionamento sul disegno?"
+    },
+    {
+      "en": "The backup supply may start automatically.",
+      "it": "L'alimentazione di riserva potrebbe avviarsi automaticamente."
+    },
+    {
+      "en": "We need to check the voltage before connecting the instrument.",
+      "it": "Dobbiamo controllare la tensione prima di collegare lo strumento."
+    },
+    {
+      "en": "The multimeter must have a valid calibration certificate.",
+      "it": "Il multimetro deve avere un certificato di taratura valido."
+    },
+    {
+      "en": "Please record every measurement in the checklist.",
+      "it": "Registrate ogni misurazione nella lista di controllo."
+    },
+    {
+      "en": "The test results will be included in the service report.",
+      "it": "I risultati saranno inclusi nel rapporto di assistenza."
+    },
+    {
+      "en": "If the access code is ready, we will enter at eight.",
+      "it": "Se il codice è pronto, entreremo alle otto."
+    },
+    {
+      "en": "If the production line is running, we will wait for permission to stop it.",
+      "it": "Se la linea è in funzione, aspetteremo il permesso di fermarla."
+    },
+    {
+      "en": "If we find a damaged cable, we will inform the site manager.",
+      "it": "Se troviamo un cavo danneggiato, informeremo il responsabile."
+    },
+    {
+      "en": "If the customer cannot provide a safe area, we will postpone the task.",
+      "it": "Se il cliente non può garantire un'area sicura, rinvieremo l'attività."
+    },
+    {
+      "en": "We have to follow the customer's emergency procedure.",
+      "it": "Dobbiamo seguire la procedura di emergenza del cliente."
+    },
+    {
+      "en": "You must not restart the machine until the guard is fitted.",
+      "it": "Non riavviate la macchina finché la protezione non è montata."
+    },
+    {
+      "en": "The technicians should bring their own protective glasses.",
+      "it": "I tecnici dovrebbero portare i propri occhiali."
+    },
+    {
+      "en": "We may need a ladder to inspect the cable route.",
+      "it": "Potremmo aver bisogno di una scala per ispezionare i cavi."
+    },
+    {
+      "en": "The platform is not suitable for work at this height.",
+      "it": "La piattaforma non è adatta a lavorare a questa altezza."
+    },
+    {
+      "en": "A harness is required near the open edge.",
+      "it": "Serve un'imbracatura vicino al bordo aperto."
+    },
+    {
+      "en": "The access hatch is located above the control panel.",
+      "it": "La botola si trova sopra il pannello di controllo."
+    },
+    {
+      "en": "The ceiling void contains several existing cable runs.",
+      "it": "L'intercapedine contiene diversi percorsi di cavi."
+    },
+    {
+      "en": "Make sure the floor is dry before setting up the tools.",
+      "it": "Assicuratevi che il pavimento sia asciutto prima di sistemare gli utensili."
+    },
+    {
+      "en": "The plant room must remain locked when nobody is inside.",
+      "it": "Il locale impianti deve restare chiuso quando è vuoto."
+    },
+    {
+      "en": "We need the customer's authorisation before changing the settings.",
+      "it": "Serve l'autorizzazione del cliente prima di modificare le impostazioni."
+    },
+    {
+      "en": "The customer is responsible for providing safe access.",
+      "it": "Il cliente deve garantire un accesso sicuro."
+    },
+    {
+      "en": "Our supervisor will give the team a short toolbox talk.",
+      "it": "Il supervisore terrà una breve riunione sulla sicurezza."
+    },
+    {
+      "en": "Please report any incident or near miss during the visit.",
+      "it": "Segnalate ogni incidente o mancato infortunio."
+    },
+    {
+      "en": "A small spill was reported near the maintenance workshop.",
+      "it": "È stato segnalato un versamento vicino all'officina."
+    },
+    {
+      "en": "No one was injured, but the area was closed for inspection.",
+      "it": "Nessuno è rimasto ferito, ma l'area è stata chiusa."
+    },
+    {
+      "en": "The guard must be replaced before the machine is restarted.",
+      "it": "La protezione va sostituita prima del riavvio."
+    },
+    {
+      "en": "We will test the emergency stop before handing the system back.",
+      "it": "Proveremo l'arresto di emergenza prima di riconsegnare il sistema."
+    },
+    {
+      "en": "The customer asked us to avoid the afternoon shift.",
+      "it": "Il cliente ci ha chiesto di evitare il turno pomeridiano."
+    },
+    {
+      "en": "Our normal working hours are from eight until five.",
+      "it": "Il nostro orario normale va dalle otto alle cinque."
+    },
+    {
+      "en": "Could we move the appointment to Thursday morning?",
+      "it": "Potremmo spostare l'appuntamento a giovedì mattina?"
+    },
+    {
+      "en": "The visit will take longer if the panel is difficult to access.",
+      "it": "La visita durerà di più se il pannello sarà difficile da raggiungere."
+    },
+    {
+      "en": "If the inspection finishes early, we will complete the extra checks.",
+      "it": "Se l'ispezione finirà presto, completeremo i controlli."
+    },
+    {
+      "en": "We should agree on the shutdown window before booking the technicians.",
+      "it": "Dovremmo concordare la finestra di arresto prima di prenotare i tecnici."
+    },
+    {
+      "en": "The customer has asked for a copy of our insurance certificate.",
+      "it": "Il cliente ha chiesto una copia del certificato assicurativo."
+    },
+    {
+      "en": "Please send the names and identification details by Friday.",
+      "it": "Inviate nomi e dati identificativi entro venerdì."
+    },
+    {
+      "en": "The security team will check each visitor's identification.",
+      "it": "La sicurezza controllerà i documenti dei visitatori."
+    },
+    {
+      "en": "We cannot take photographs in the restricted area.",
+      "it": "Non possiamo scattare foto nell'area riservata."
+    },
+    {
+      "en": "The site rules prohibit smoking near the storage tanks.",
+      "it": "Le regole vietano di fumare vicino ai serbatoi."
+    },
+    {
+      "en": "All tools must be removed at the end of the visit.",
+      "it": "Gli utensili vanno rimossi al termine della visita."
+    },
+    {
+      "en": "We will leave the equipment in a safe condition.",
+      "it": "Lasceremo l'attrezzatura in condizioni sicure."
+    },
+    {
+      "en": "The supervisor will sign the checklist after the inspection.",
+      "it": "Il supervisore firmerà la lista dopo l'ispezione."
+    },
+    {
+      "en": "Please inform reception when the team leaves the building.",
+      "it": "Informate la reception quando la squadra esce."
+    },
+    {
+      "en": "If the site manager changes the schedule, call our office.",
+      "it": "Se il responsabile cambia il programma, chiamate l'ufficio."
+    },
+    {
+      "en": "We would rather postpone the visit than work without a permit.",
+      "it": "Preferiremmo rinviare la visita piuttosto che lavorare senza permesso."
+    },
+    {
+      "en": "The safest option is to isolate the equipment before opening it.",
+      "it": "La scelta più sicura è sezionare l'attrezzatura prima di aprirla."
+    },
+    {
+      "en": "The customer confirmed that the maintenance area would be available.",
+      "it": "Il cliente ha confermato che l'area sarebbe stata disponibile."
+    },
+    {
+      "en": "Once the induction is finished, the manager will escort us inside.",
+      "it": "Finito il briefing, il responsabile ci accompagnerà all'interno."
+    },
+    {
+      "en": "We will not begin until everyone understands the emergency arrangements.",
+      "it": "Non inizieremo finché tutti avranno capito le procedure di emergenza."
+    },
+    {
+      "en": "A clear access route will help us finish on schedule.",
+      "it": "Un percorso libero ci aiuterà a finire nei tempi."
+    },
+    {
+      "en": "The visit has been rescheduled because the line cannot be stopped.",
+      "it": "La visita è stata riprogrammata perché la linea non può essere fermata."
+    }
+  ],
+  "dialogue": [
+    [
+      "Service coordinator",
+      "I'm calling to arrange our engineers' visit next week."
+    ],
+    [
+      "Site manager",
+      "What work do you need to carry out?"
+    ],
+    [
+      "Service coordinator",
+      "We need to inspect the main control panel and test the emergency stop."
+    ],
+    [
+      "Site manager",
+      "The line will be running in the morning. You can work after one."
+    ],
+    [
+      "Service coordinator",
+      "Will someone be available to isolate the power supply?"
+    ],
+    [
+      "Site manager",
+      "Our maintenance supervisor will handle the isolation."
+    ],
+    [
+      "Service coordinator",
+      "Do our engineers need a safety induction?"
+    ],
+    [
+      "Site manager",
+      "Yes, all visitors must attend a briefing at reception."
+    ],
+    [
+      "Service coordinator",
+      "I'll send their names and identification details by Friday."
+    ],
+    [
+      "Site manager",
+      "Please bring safety shoes, glasses and high-visibility vests."
+    ],
+    [
+      "Service coordinator",
+      "Do we also need a permit to work?"
+    ],
+    [
+      "Site manager",
+      "I will prepare it before you arrive."
+    ]
+  ],
+  "readings": [
+    {
+      "title": "Preparing for a controlled shutdown",
+      "text": "A service company was asked to inspect a control panel inside a packaging plant. The customer explained that the production line could only be stopped during a short maintenance window on Thursday afternoon. Before confirming the visit, the service coordinator requested the latest site rules, the isolation procedure and the name of the person responsible for authorising the work. The customer also required the engineers to attend a safety induction and bring their own protective equipment. Both companies agreed that the power supply would be isolated by the customer's maintenance supervisor before the inspection began.",
+      "question": "Who will isolate the power supply?",
+      "options": [
+        "The service coordinator.",
+        "The customer's maintenance supervisor.",
+        "The production operator.",
+        "The security receptionist."
+      ],
+      "answer": 1,
+      "explanation": "The customer assigned the isolation procedure to its maintenance supervisor."
+    },
+    {
+      "title": "A change to the access arrangements",
+      "text": "Two technicians arrived at the factory at the agreed time, but the security desk could not find their names on the visitor list. The site manager discovered that the updated list had been sent to an old email address. Rather than allowing the technicians to enter without registration, he contacted security and asked them to verify the visitors' identification. The delay lasted twenty-five minutes. After the visit, the service coordinator agreed to request written confirmation whenever access details were changed.",
+      "question": "Why were the technicians delayed?",
+      "options": [
+        "They had forgotten their safety shoes.",
+        "The updated list was sent to an outdated address.",
+        "The production line was still running.",
+        "The site manager was absent."
+      ],
+      "answer": 1,
+      "explanation": "Security had not received the updated visitor list because it went to an old address."
+    },
+    {
+      "title": "Reporting a near miss",
+      "text": "During a maintenance visit, a technician noticed that a temporary cable was crossing a walkway. A worker nearly tripped over it while carrying a box. Nobody was injured, but the technician stopped the activity and informed the site supervisor. The cable was moved and a warning barrier was installed. The supervisor recorded the near miss and reminded the team that temporary cables must be routed away from pedestrian areas whenever possible.",
+      "question": "What happened immediately after the near miss?",
+      "options": [
+        "The technician stopped work and informed the supervisor.",
+        "The visit was cancelled permanently.",
+        "The cable was left in place.",
+        "The worker restarted the machine."
+      ],
+      "answer": 0,
+      "explanation": "The technician stopped the activity and reported the hazard."
+    },
+    {
+      "title": "Choosing the right appointment",
+      "text": "The customer offered a visit on Monday morning, but the electrical supervisor would not be available until the afternoon. Because the work involved opening an electrical enclosure, the company decided not to proceed without the authorised supervisor. It proposed Tuesday instead. The customer accepted the new appointment and confirmed that the permit to work would be prepared in advance. The service company updated its travel arrangements and informed all three technicians.",
+      "question": "Why was Monday morning rejected?",
+      "options": [
+        "The technicians were on holiday.",
+        "The authorised supervisor would not be present.",
+        "The site was closed all day.",
+        "The permit had expired."
+      ],
+      "answer": 1,
+      "explanation": "The work required the authorised supervisor, who was unavailable on Monday morning."
+    },
+    {
+      "title": "Closing the work area",
+      "text": "At the end of the intervention, the engineers removed their tools, checked that the protective covers were fitted and completed the service checklist. The customer's supervisor inspected the area before signing the handover form. One test result was still pending, so the engineers marked it in the report and agreed to send the measurement by email the following morning. The equipment was left isolated because the customer planned to restart the line after its own final checks.",
+      "question": "Why was the equipment left isolated?",
+      "options": [
+        "The engineers had lost the key.",
+        "The customer wanted to complete its own checks before restarting.",
+        "The checklist was missing.",
+        "The production line had been sold."
+      ],
+      "answer": 1,
+      "explanation": "The customer planned to carry out final checks before restarting the line."
+    }
+  ],
+  "listenings": [
+    {
+      "title": "Instructions from reception",
+      "text": "Before entering the factory, leave your identification documents at the security desk. You will receive a visitor pass, which must be visible at all times. The safety induction starts at half past eight in the training room on the first floor. Do not go directly to production. The site manager will meet you after the briefing and escort you to the maintenance workshop.",
+      "question": "Where will the safety induction take place?",
+      "options": [
+        "At the security desk.",
+        "In the training room on the first floor.",
+        "In the maintenance workshop.",
+        "Inside production."
+      ],
+      "answer": 1,
+      "explanation": "The announcement specifies the training room on the first floor."
+    },
+    {
+      "title": "Changing the maintenance window",
+      "text": "I've spoken to production. They cannot stop the line at one because an urgent order is being completed. They can give us access at four, but we would have only ninety minutes. If that is not enough, we will have to move the intervention to Friday morning. Please check with your engineers and let me know before lunch.",
+      "question": "What alternative is offered if ninety minutes is insufficient?",
+      "options": [
+        "Thursday at eight.",
+        "Friday morning.",
+        "Saturday afternoon.",
+        "Monday evening."
+      ],
+      "answer": 1,
+      "explanation": "The speaker proposes Friday morning if the shorter window is insufficient."
+    },
+    {
+      "title": "A safety reminder",
+      "text": "Before we start, remember that the main electrical supply must be isolated and locked off. Do not rely on indicator lights alone. Use the approved test instrument to verify that the circuit is dead, and record the result on the checklist. If you are unsure about an isolation point, stop and contact the site supervisor. Nobody is authorised to remove another person's lock.",
+      "question": "How must technicians verify that the circuit is dead?",
+      "options": [
+        "By checking indicator lights only.",
+        "By using the approved test instrument.",
+        "By asking reception.",
+        "By restarting the equipment."
+      ],
+      "answer": 1,
+      "explanation": "They must use an approved test instrument and record the result."
+    },
+    {
+      "title": "An access problem",
+      "text": "The delivery entrance is closed today because repair work is taking place outside. Please use the visitor entrance on the east side of the building. There is a temporary sign beside the car park. Call me when you arrive, and I will come down to meet you. Do not move the barriers or use the loading bay.",
+      "question": "Which entrance should visitors use?",
+      "options": [
+        "The loading bay.",
+        "The delivery entrance.",
+        "The visitor entrance on the east side.",
+        "The emergency exit."
+      ],
+      "answer": 2,
+      "explanation": "The speaker directs visitors to the east-side visitor entrance."
+    },
+    {
+      "title": "Confirming responsibilities",
+      "text": "To confirm tomorrow's arrangements: your team will bring the test instruments and protective equipment. Our maintenance supervisor will isolate the machine and issue the permit to work. Reception will prepare visitor passes, and I will conduct the safety induction. If anything changes, contact me directly rather than the general office.",
+      "question": "Who will issue the permit to work?",
+      "options": [
+        "The service technicians.",
+        "The receptionist.",
+        "The customer's maintenance supervisor.",
+        "The general office."
+      ],
+      "answer": 2,
+      "explanation": "The maintenance supervisor will isolate the machine and issue the permit."
+    }
+  ]
+}
 ];
